@@ -45,3 +45,24 @@ The functional requirements of SweatSession are listed as follows:
 * Users should be notified of their gym progress
 * Users should be notified of any significant or relevant updates.
 
+***
+
+> ### Use Case Diagrams
+Below are some use case diagrams of the features we are implementing right now.
+
+* Authentication Subsystem
+  * <img width="207" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/648d95d8-2a70-42eb-8bc3-1a642cdfac45">
+
+
+* Profile Subsystem
+  * <img width="223" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/ea3f0387-8a74-483c-a2b0-5852e91bf165">
+
+
+* Friends Subsystem
+  * <img width="227" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/1240cc9a-84ea-4caa-bc4a-295774b2f3d6">
+
+
+* Scheduling Subsystem
+  * <img width="186" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/5913092e-7949-493a-8802-202a417e7034">
+
+

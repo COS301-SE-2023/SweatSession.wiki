@@ -65,4 +65,6 @@ Below are some use case diagrams of the features we are implementing right now.
 * Scheduling Subsystem
   * <img width="186" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/5913092e-7949-493a-8802-202a417e7034">
 
+> Class Diagram
 
+![Capture](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/f485a6fa-52c5-45b5-a690-0656e3d47656)

@@ -65,6 +65,18 @@ Below are some use case diagrams of the features we are implementing right now.
 * Scheduling Subsystem
   * <img width="186" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/5913092e-7949-493a-8802-202a417e7034">
 
-> Class Diagram
+> ### Class Diagram
 
 ![Capture](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/f485a6fa-52c5-45b5-a690-0656e3d47656)
+
+> ### Technology Choices
+
+| **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
+| ------------- | ---------------- | ---------------- | ---------------- |
+| Database      | MySQL            | PostgreSQL       | MongoDB          |
+| Overview      | Relational database management system (RDBMS) widely used for its ease of use and scalability. | Advanced open-source RDBMS known for its robustness, extensibility, and compliance with SQL standards. | NoSQL document-oriented database designed for scalability, flexibility, and high performance. |
+| Pros          | - Mature and widely adopted<br>- ACID compliance<br>- Strong community support | - Extensive features and extensions<br>- Highly reliable and durable<br>- Concurrency control and transaction support | - Flexible schema design<br>- Horizontal scalability<br>- High-performance queries<br>- Replication and sharding |
+| Cons          | - Limited support for unstructured data<br>- Vertical scalability challenges | - Complexity in initial setup and configuration<br>- Less intuitive error messages | - Lack of transaction support<br>- Eventual consistency model<br>- Not suitable for complex relationships |
+| Alignment     | - Fits well with the selected architecture's emphasis on scalability and ease of use<br>- Can be integrated with object-relational mapping (ORM) frameworks | - Aligns with the architecture's focus on extensibility and compliance with SQL standards<br>- Can be combined with sharding techniques for scalability | - Supports the architecture's flexibility and schema evolution<br>- Suitable for handling large volumes of unstructured data<br>- Integrates well with microservices architecture |
+| Final Choice   | MySQL            | PostgreSQL       | MongoDB          |
+

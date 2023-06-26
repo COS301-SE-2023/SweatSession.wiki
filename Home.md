@@ -80,4 +80,17 @@ Below are some use case diagrams of the features we are implementing right now.
 | Alignment     | - Fits well with the selected architecture's emphasis on scalability and ease of use<br>- Can be integrated with object-relational mapping (ORM) frameworks | - Supports serverless architecture and real-time updates<br>- Fits well with microservices architecture<br>- Suitable for cloud-based deployments | - Supports the architecture's flexibility and schema evolution<br>- Suitable for handling large volumes of unstructured data<br>- Integrates well with microservices architecture |
 | Final Choice   |                  | Firestore        |                |
 
+## Testing Suit
+| **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
+| ------------- | ---------------- | ---------------- | ---------------- |
+| Database      | MySQL            | Firestore        | MongoDB          |
+| Overview      | Relational database management system (RDBMS) widely used for its ease of use and scalability. | Flexible and scalable NoSQL document database provided by Google Cloud Platform. | NoSQL document-oriented database designed for scalability, flexibility, and high performance. |
+| Pros          | - Mature and widely adopted<br>- ACID compliance<br>- Strong community support | - Fully managed and serverless<br>- Real-time updates with Firebase<br>- Automatic scaling and sharding | - Flexible schema design<br>- Horizontal scalability<br>- High-performance queries<br>- Replication and sharding |
+| Cons          | - Limited support for unstructured data<br>- Vertical scalability challenges | - Vendor lock-in to Google Cloud Platform<br>- Limited query capabilities compared to MongoDB | - Lack of transaction support<br>- Eventual consistency model<br>- Not suitable for complex relationships |
+| Alignment     | - Fits well with the selected architecture's emphasis on scalability and ease of use<br>- Can be integrated with object-relational mapping (ORM) frameworks | - Supports serverless architecture and real-time updates<br>- Fits well with microservices architecture<br>- Suitable for cloud-based deployments | - Supports the architecture's flexibility and schema evolution<br>- Suitable for handling large volumes of unstructured data<br>- Integrates well with microservices architecture |
+| Final Choice   |                  | Firestore        |                |
+
+
+
+
 

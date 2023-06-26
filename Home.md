@@ -108,15 +108,14 @@ After taking all our other options into consideration , our final choice was Ion
 ## Backend
 | **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
 | ------------- | ---------------- | ---------------- | ---------------- |
-| Frontend       | Ionic            | React Native        | Flutter          |
-| Overview      | Open-source framework for creating user interfaces that work on any operating system| Open-source framework for building native mobile apps using JavaScript and React | Open-source framework for building native mobile apps using Dart |
-| Pros          | Well-integrated framework with a simple and responsive UI. Popular and widely used, with many support options| Allows for building native apps using JavaScript. Supports platform-specific APIs and plugins| High performance and fast development. Hot Reload feature for faster development|
-| Cons          | May have performance issues compared to other frameworks. Limited access to native device features compared to native development |Steeper learning curve compared to other frameworks. Reliance on third-party libraries for certain advanced functionalities. |Reliance on the Dart programming language, which may require developers to learn a new language. Limited access to native features, smaller community |
+| Backend       | Nodejs            | Nestjs        | Django          |
+| Overview      | Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It uses an event-driven, non-blocking I/O model, making it highly efficient for handling concurrent connections and real-time applications.| Nest.js is a progressive Node.js framework built with TypeScript. It uses modern architectural patterns and provides a structured approach to building scalable and efficient server-side applications. | Django is a high-level Python web framework that follows the model-template-view (MTV) architectural pattern. It provides a complete set of tools and libraries for rapid development and emphasizes reusability and code efficiency. |
+| Pros          | Node.js has a large and mature ecosystem of libraries and packages available through npm, allowing developers to quickly leverage existing tools and modules. Node.js excels in building applications that require real-time communication, such as chat applications and gaming servers.| Nest.js promotes the use of SOLID principles and provides a modular structure that allows for better code organization and maintainability.| Django has built-in features for handling user authentication, authorization, and security, making it easier to implement secure applications.|
+| Cons          | Node.js provides a basic runtime environment, but developers may need to manually configure additional features like routing, authentication, and database connections. |The modular and structured approach of Nest.js can add overhead and complexity to smaller projects that don't necessarily require such a level of organization. |Due to its nature as a Python framework, Django can be slower in terms of raw performance compared to Node.js, especially for high-traffic or real-time applications. |
 
 
-### Final Choice ; Ionic
-After taking all our other options into consideration , our final choice was Ionic as its features are inline with our development needs in terms of providing responsive UI and importantly considering that our application is cross platform and ionic provides an open source mobile toolkit for building high quality, cross-platform native and web app experiences.
-
+### Final Choice ; Nodejs
+The reason we chose Nodejs as our option of choice is because Node.js follows an event-driven, non-blocking I/O model, which makes it well-suited for handling real-time applications and APIs , which is a major component in our application, as well as for its single-threaded, event-driven architecture that allows it to handle a large number of concurrent connections efficiently.
                        
 
 

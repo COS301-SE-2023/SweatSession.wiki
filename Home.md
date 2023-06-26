@@ -91,7 +91,31 @@ After taking all our other options into consideration , our final choice was Fir
 | Cons          | Requires additional configuration and setup for features such as test runners. Mocha itself does not come with built-in features like snapshot testing or code coverage reporting. You will need to rely on additional libraries or plugins to add these features to your testing setup. | May not be ideal for large projects that require integration with external libraries. You may need to spend more time configuring Jest to work with specific libraries. | May not have as many advanced features as Jest or Mocha. Jasmine may not integrate as seamlessly with other frameworks or libraries. |
 
 ###  Final Choice ; Jest Testing Suite
-We chose the Jest Testing Suite as final choice as it appealed to our needs of having a testing framework that is easy to use and configure , while at the same time offering a comprehensive set of testing features and fast performance .
+We chose the Jest Testing Suite as our final choice as it appealed to our needs of having a testing framework that is easy to use and configure , while at the same time offering a comprehensive set of testing features and fast performance .
+
+## Frontend
+| **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
+| ------------- | ---------------- | ---------------- | ---------------- |
+| Frontend       | Ionic            | React Native        | Flutter          |
+| Overview      | Open-source framework for creating user interfaces that work on any operating system| Open-source framework for building native mobile apps using JavaScript and React | Open-source framework for building native mobile apps using Dart |
+| Pros          | Well-integrated framework with a simple and responsive UI. Popular and widely used, with many support options| Allows for building native apps using JavaScript. Supports platform-specific APIs and plugins| High performance and fast development. Hot Reload feature for faster development|
+| Cons          | May have performance issues compared to other frameworks. Limited access to native device features compared to native development |Steeper learning curve compared to other frameworks. Reliance on third-party libraries for certain advanced functionalities. |Reliance on the Dart programming language, which may require developers to learn a new language. Limited access to native features, smaller community |
+
+
+### Final Choice ; Ionic
+After taking all our other options into consideration , our final choice was Ionic as its features are inline with our development needs in terms of providing responsive UI and importantly considering that our application is cross platform and ionic provides an open source mobile toolkit for building high quality, cross-platform native and web app experiences.
+
+## Backend
+| **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
+| ------------- | ---------------- | ---------------- | ---------------- |
+| Frontend       | Ionic            | React Native        | Flutter          |
+| Overview      | Open-source framework for creating user interfaces that work on any operating system| Open-source framework for building native mobile apps using JavaScript and React | Open-source framework for building native mobile apps using Dart |
+| Pros          | Well-integrated framework with a simple and responsive UI. Popular and widely used, with many support options| Allows for building native apps using JavaScript. Supports platform-specific APIs and plugins| High performance and fast development. Hot Reload feature for faster development|
+| Cons          | May have performance issues compared to other frameworks. Limited access to native device features compared to native development |Steeper learning curve compared to other frameworks. Reliance on third-party libraries for certain advanced functionalities. |Reliance on the Dart programming language, which may require developers to learn a new language. Limited access to native features, smaller community |
+
+
+### Final Choice ; Ionic
+After taking all our other options into consideration , our final choice was Ionic as its features are inline with our development needs in terms of providing responsive UI and importantly considering that our application is cross platform and ionic provides an open source mobile toolkit for building high quality, cross-platform native and web app experiences.
 
                        
 

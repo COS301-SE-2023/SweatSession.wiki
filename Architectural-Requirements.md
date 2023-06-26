@@ -71,7 +71,7 @@ Our system's architecture makes use of the layered-architecture approach. This a
 | Alignment     | - Fits well with the selected architecture's emphasis on scalability and ease of use<br>- Can be integrated with object-relational mapping (ORM) frameworks | - Supports serverless architecture and real-time updates<br>- Fits well with microservices architecture<br>- Suitable for cloud-based deployments | - Supports the architecture's flexibility and schema evolution<br>- Suitable for handling large volumes of unstructured data<br>- Integrates well with microservices architecture |
 
 ### Final Choice ; Firestore 
-After taking all our other options into consideration , our final choice was Firestore as it fits our needs of having a scalable and flexible database which provides real-time updates and cloud functions. 
+After taking all our other options into consideration , our final choice was Firestore as it fits our needs of having a scalable and flexible database which provides real-time updates and cloud functions. Firebase also does not enforce rigid table structures like traditional relational databases, making it more suitable for agile development and rapid iterations. 
 
 ## Testing Suite
 | **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
@@ -82,7 +82,7 @@ After taking all our other options into consideration , our final choice was Fir
 | Cons          | Requires additional configuration and setup for features such as test runners. Mocha itself does not come with built-in features like snapshot testing or code coverage reporting. You will need to rely on additional libraries or plugins to add these features to your testing setup. | May not be ideal for large projects that require integration with external libraries. You may need to spend more time configuring Jest to work with specific libraries. | May not have as many advanced features as Jest or Mocha. Jasmine may not integrate as seamlessly with other frameworks or libraries. |
 
 ###  Final Choice ; Jest Testing Suite
-We chose the Jest Testing Suite as our final choice as it appealed to our needs of having a testing framework that is easy to use and configure , while at the same time offering a comprehensive set of testing features and fast performance .
+We chose the Jest Testing Suite as our final choice as it appealed to our needs of having a testing framework that is easy to use and configure , while at the same time offering a comprehensive set of testing features and fast performance .Jest also includes built-in code coverage reports, which will assist us to measure the percentage of code covered by our tests to help us test efficiently.
 
 ## Frontend
 | **Component** | **Technology 1** | **Technology 2** | **Technology 3** |

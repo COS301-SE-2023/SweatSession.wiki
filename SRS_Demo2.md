@@ -47,6 +47,59 @@ The functional requirements of SweatSession are listed as follows:
 
 ***
 
+## User Stories
+
+### Friends
+
+   As a user,
+   I want to be able to add friends on the app,
+   So that I can connect with them and see their activities.
+
+### Notifications
+
+   As a user,
+   I want to receive notifications for relevant events such as friend requests,
+   So that I can stay updated with important activities on the app.
+
+### Workout Tracking
+
+   As a user,
+   I want to create a workout and log my weights on the workout-tracking page,
+   So that I can keep track of my progress.
+
+### Schedules 
+
+*   As a user,
+   I want to create, delete, and manage workout schedules with relevant data,
+   So that I can plan my workouts effectively and know which exercises correlate to which data.
+
+*   As a user,
+   I want my schedules to calculate the time remaining until the scheduled workout,
+   So that I can stay aware of upcoming workouts and prepare accordingly.
+
+
+### Points 
+
+   As a user,
+   I want to earn points by completing fitness challenges,
+   So that I can stay motivated and track my achievements.
+
+
+### Badges
+
+   As a user,
+   I want to earn badges by completing activities such as adding friends and completing workouts,
+   So that I can showcase my accomplishments and stay motivated.
+
+### Fitness
+
+   As a user,
+   I want to set fitness goals for myself,
+   So that I can have a clear target to work towards.
+
+***
+
+
 > ### Use Case Diagrams
 Below are some use case diagrams of the features we are implementing right now.
 

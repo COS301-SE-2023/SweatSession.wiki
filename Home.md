@@ -70,7 +70,7 @@ Below are some use case diagrams of the features we are implementing right now.
 ![Capture](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/f485a6fa-52c5-45b5-a690-0656e3d47656)
 
 > ### Technology Choices
-
+* Databases
 | **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
 | ------------- | ---------------- | ---------------- | ---------------- |
 | Database      | MySQL            | Firestore        | MongoDB          |

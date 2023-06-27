@@ -1,6 +1,7 @@
 # Architectural Design Strategy
 ***
 
+Strategy: Our chosen architectural designs are based on our technology choices and our Architectural Quality Requirements. 
 # Architectural Patterns and Styles
 ***
 

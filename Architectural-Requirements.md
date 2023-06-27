@@ -1,4 +1,7 @@
-# Architectural Patterns
+# Architectural Design Strategy
+***
+
+# Architectural Patterns and Styles
 ***
 
 
@@ -59,6 +62,8 @@ We use Firestore for our backend which has in-built security features and encryp
 ### Maintainability
 
 Our system's architecture makes use of the layered-architecture approach. This approach naturally separates concerns of operations, which promotes low-coupling which in turn improves maintainability as functions are independent of one another.
+
+> ### Architectural Constraints
 
 > ### Technology Choices
 ## Databases

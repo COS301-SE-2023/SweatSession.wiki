@@ -25,6 +25,8 @@ The Service-Oriented Architecture pattern was another approach we decided to int
 
 
 
+![architecturediagram](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/f8ce9515-adad-4819-b864-879d1f722710)
+![clientserver](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/6d9b2698-bc79-4ddc-8d10-b2bdebac97ea)
 
 
 # Quality Requirements

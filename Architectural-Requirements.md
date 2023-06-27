@@ -96,7 +96,7 @@ We chose the Jest Testing Suite as our final choice as it appealed to our needs 
 ## Frontend
 | **Component** | **Technology 1** | **Technology 2** | **Technology 3** |
 | ------------- | ---------------- | ---------------- | ---------------- |
-| Frontend       | Ionic            | React Native        | Flutter          |
+| Frontend       | Ionic-Angular            | React Native        | Flutter          |
 | Overview      | Open-source framework for creating user interfaces that work on any operating system| Open-source framework for building native mobile apps using JavaScript and React | Open-source framework for building native mobile apps using Dart |
 | Pros          | Well-integrated framework with a simple and responsive UI. Popular and widely used, with many support options| Allows for building native apps using JavaScript. Supports platform-specific APIs and plugins| High performance and fast development. Hot Reload feature for faster development|
 | Cons          | May have performance issues compared to other frameworks. Limited access to native device features compared to native development |Steeper learning curve compared to other frameworks. Reliance on third-party libraries for certain advanced functionalities. |Reliance on the Dart programming language, which may require developers to learn a new language. Limited access to native features, smaller community |

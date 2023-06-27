@@ -67,6 +67,7 @@ We use Firestore for our backend which has in-built security features and encryp
 Our system's architecture makes use of the layered-architecture approach. This approach naturally separates concerns of operations, which promotes low-coupling which in turn improves maintainability as functions are independent of one another.
 
 > ### Architectural Constraints
+Each component should belong to one layer.
 The Clients and the Server must connect through request and reply connectors.
 
 > ### Technology Choices

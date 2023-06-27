@@ -103,6 +103,25 @@ The functional requirements of SweatSession are listed as follows:
 > ### Use Case Diagrams
 Below are some use case diagrams of the features we are implementing right now.
 
+## NEW FOR DEMO 2
+
+* Workout Tracking
+  * <img width="367" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/51c836c8-62a5-4a41-9954-bd8c372e657f">
+
+* Badges 
+  * <img width="478" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/ce270878-8320-4754-8b6c-71935dde68fe">
+
+* Points
+  * <img width="360" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/506df1a7-8f7d-4bae-bc8e-fa1400b75c1f">
+
+* Goals
+  * <img width="224" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/24ea1271-a363-4cfc-94ad-b62b5357b923">
+
+* Schedule Subsystem
+  * <img width="416" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/ed5e62ab-a369-47de-98b3-2923d954e1ed">
+
+***
+
 * Authentication Subsystem
   * <img width="207" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/648d95d8-2a70-42eb-8bc3-1a642cdfac45">
 
@@ -115,8 +134,8 @@ Below are some use case diagrams of the features we are implementing right now.
   * <img width="227" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/1240cc9a-84ea-4caa-bc4a-295774b2f3d6">
 
 
-* Scheduling Subsystem
-  * <img width="186" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/5913092e-7949-493a-8802-202a417e7034">
+
+
 
 > ### Class Diagram
 

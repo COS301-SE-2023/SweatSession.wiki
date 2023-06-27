@@ -1,7 +1,7 @@
 # Architectural Design Strategy
 ***
 
-Strategy: Our chosen architectural designs are based on our technology choices and our Architectural Quality Requirements. 
+Strategy: Our chosen architectural designs are based on our technology choices and our Architectural Quality Requirements, so that we develop a smoothly functioning app that operates the way the client wants it to.
 # Architectural Patterns and Styles
 ***
 

@@ -47,3 +47,38 @@ Verify the installation by executing node -v
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
+Yarn Installation
+
+### Installation Steps For Windows
+
+1. Open terminal
+
+2.Run the command: npm install --global yarn
+
+
+### Installation Steps For Linux
+
+1.Open the terminal
+
+2.Run the command: sudo apt install --no-install-recommends yarn
+
+
+### Installation Steps For Mac
+
+1. Open terminal
+
+2.brew install yarn
+
+### Verification
+
+Verify the installation by executing yarn --version
+
+
+ <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/e02c511a-a3f4-4a47-ba3d-5b8561fa883c"/>
+
+
+
+
+
+
+

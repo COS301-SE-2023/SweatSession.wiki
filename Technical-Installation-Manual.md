@@ -7,7 +7,8 @@ rewards for achieving their fitness goals. In order for the user to run the Swea
 
 ##  Backend
 
-Nodejs :version 16+
+### Nodejs :version 16+
+
 ### Installation Steps For Windows
 
 1.Open your web browser
@@ -47,7 +48,7 @@ Verify the installation by executing node -v
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
-Yarn Installation
+### Yarn Installation
 
 ### Installation Steps For Windows
 

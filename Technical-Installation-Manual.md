@@ -24,3 +24,29 @@ Nodejs :version 16+
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
+### Installation Steps For Linux
+
+1.Open the terminal
+
+2.Run the following command: sudo apt install nodejs 
+
+3.Verify the installation by executing node -v
+
+ <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
+
+### Installation Steps For Mac
+
+1.Open your web browser
+
+2.Go to the Node.js website
+
+3.Choose the LTS version
+
+4.Download the macOS installer for the 64bit version
+
+5.Run the installer 
+
+6.Verify the installation by executing node -v
+
+ <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
+

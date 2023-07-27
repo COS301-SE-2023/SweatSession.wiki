@@ -9,7 +9,9 @@ rewards for achieving their fitness goals. In order for the user to run the Swea
 
 Nodejs :version 16+
 ### Installation Steps For Windows
+
 1.Open your web browser
+
 2.Go to the Node.js website
 3.Choose the LTS version
 4.Download the Windows installer for the 64bit version

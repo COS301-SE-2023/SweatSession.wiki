@@ -20,9 +20,6 @@ Nodejs :version 16+
 
 5.Run the installer 
 
-6.Verify the installation by executing node -v
-
- <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
 ### Installation Steps For Linux
 
@@ -30,9 +27,7 @@ Nodejs :version 16+
 
 2.Run the following command: sudo apt install nodejs 
 
-3.Verify the installation by executing node -v
 
- <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
 ### Installation Steps For Mac
 
@@ -46,7 +41,9 @@ Nodejs :version 16+
 
 5.Run the installer 
 
-6.Verify the installation by executing node -v
+### Verification
+
+Verify the installation by executing node -v
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 

@@ -1,2 +1,3 @@
 # SweatSession
+
 ## Technical Installation Manual

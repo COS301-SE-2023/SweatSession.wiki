@@ -133,6 +133,8 @@ Verify the installation by executing ionic -v
 
 # Deployment/Running
 
+* [SweatSession/UserManual](https://www.canva.com/design/DAFpohzPf0o/yworgL9dgz7yBvimlBK_4w/edit?utm_content=DAFpohzPf0o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 
 
 

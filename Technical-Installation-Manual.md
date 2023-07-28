@@ -52,7 +52,7 @@ Verify the installation by executing node -v
 
 ### Installation Steps For Windows
 
-1. Open terminal
+1.Open terminal
 
 2.Run the command: npm install --global yarn
 
@@ -66,7 +66,7 @@ Verify the installation by executing node -v
 
 ### Installation Steps For Mac
 
-1. Open terminal
+1.Open terminal
 
 2.brew install yarn
 
@@ -76,6 +76,29 @@ Verify the installation by executing yarn --version
 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/e02c511a-a3f4-4a47-ba3d-5b8561fa883c"/>
+
+
+## Frontend
+
+### Angular :version 16
+
+### Installation Steps For All Operating Systems
+
+1. Open the terminal
+
+2.Run the following command: npm install -g @angular/cli
+
+### Verification
+
+Verify the installation by executing ng version
+
+
+
+<img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
+
+
+
+
 
 
 

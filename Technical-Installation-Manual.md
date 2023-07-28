@@ -126,7 +126,11 @@ Verify the installation by executing ionic -v
 
 ## Install Dependencies
 
-1. 
+1.Run the following command: yarn install
+
+
+
+<img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/10121e2b-1324-4e65-a959-34be33f8d500"/>
 
 
 

@@ -110,7 +110,8 @@ Verify the installation by executing ng version
 Verify the installation by executing ionic -v
 
 
-<img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
+
+<img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/68956d2e-18a6-4ccd-8904-2444de438bf5"/>
 
 
 

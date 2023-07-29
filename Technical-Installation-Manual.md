@@ -114,6 +114,12 @@ Verify the installation by executing ionic -v
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/68956d2e-18a6-4ccd-8904-2444de438bf5"/>
 
 
+## Firestore Database
+
+1.Add Firebase Project
+  *Go to [Firebase Console](https://console.firebase.google.com/), login with your Google Account, then click on Add Project.  
+
+
 # Installation
 
 1.A Github account is required as well as the latest version of Git

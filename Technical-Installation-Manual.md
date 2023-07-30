@@ -141,7 +141,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 1. Add Firebase Project
   *Go to [Firebase Console](https://console.firebase.google.com/), login with your Google Account, then click on Add Project.
-  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/727de6e7-86d4-4a10-a8e7-b7bf59d84dd0"/>
+  <img style="width: 50%;" src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/727de6e7-86d4-4a10-a8e7-b7bf59d84dd0"/>
 
 2. Enter Project name, set Project Id and click on Continue.
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/3277c4a9-9adb-4825-b52a-127e519b4b94"/>

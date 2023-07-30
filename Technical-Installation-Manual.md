@@ -174,7 +174,9 @@ Verify the installation by executing <b>ionic -v</b>
 
 6. Open the terminal and run the following command to install firebase cli: <b>npm install -g firebase-tools</b>
 
-7.Create a <b>.env</b> file and add the
+7. Create a <b>.env</b> file and add the details from the firebase config in step 5. It should look like the picture below: 
+
+ <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/def493d9-2c68-46fd-af5c-d46c7b60bf6e"/>
 
 
  

@@ -121,7 +121,7 @@ Verify the installation by executing <b>ng version</b>
 
 
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
-
+<br>
 
 ## Ionic :version 7.1+
 
@@ -138,7 +138,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/68956d2e-18a6-4ccd-8904-2444de438bf5"/>
-
+<br>
 
 # Firestore Database
 
@@ -181,18 +181,7 @@ Verify the installation by executing <b>ionic -v</b>
 7. Create a <b>.env</b> file and add the details from the firebase config in step 5. It should look like the picture below with the details filled completely: 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/def493d9-2c68-46fd-af5c-d46c7b60bf6e"/>
-
-
- 
-
-
-
-
-
-
-
-   
-
+<br>
 
 # Installation
 
@@ -216,6 +205,13 @@ Verify the installation by executing <b>ionic -v</b>
 
 
 # Deployment/Running
+1. To run the project on Windows:
+   * Run the following command: <b>yarn start:windows</b>
+
+2. To run the project on Linux or Mac:
+   * Run the following command: <b>yarn start</b>
+
+3. To access the app, open the browser of your choice to [localhost:4200](localhost:4200)
 
 * [SweatSession/UserManual](https://www.canva.com/design/DAFpohzPf0o/yworgL9dgz7yBvimlBK_4w/edit?utm_content=DAFpohzPf0o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 

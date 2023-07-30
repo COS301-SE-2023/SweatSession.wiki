@@ -171,6 +171,10 @@ Verify the installation by executing <b>ionic -v</b>
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/292f0fba-4d58-47c4-bc0c-c851859ad01b"/>
 
 
+6. Open the terminal and run the following command to install firebase cli: <b>npm install -g firebase-tools</b>
+ 
+
+
 
 
 

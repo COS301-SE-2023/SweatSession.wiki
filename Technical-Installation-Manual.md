@@ -140,22 +140,33 @@ Verify the installation by executing <b>ionic -v</b>
 ## Firestore Database
 
 1. Add Firebase Project
+
+
   *Go to [Firebase Console](https://console.firebase.google.com/), login with your Google Account, then click on Add Project.
   <img style="width: 50%;" src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/727de6e7-86d4-4a10-a8e7-b7bf59d84dd0"/>
 
+
 2. Enter Project name, set Project Id and click on Continue.
+
+
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/3277c4a9-9adb-4825-b52a-127e519b4b94"/>
 
-3. Register App and get Firebase SDK
+
+3. Register App and get Firebase SDK.
+
   * Now browser turns into following view:
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/13e589b4-12b6-4e04-adb3-60afba2d3b3e"/>
 
+
 4. Click on Web App, you will see:
+
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/ef496e10-6962-4ba4-bcd8-272e10b1fb0b"/>
 
+
 5. Set the nickname and choose Register App for turning into next step.
+
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/292f0fba-4d58-47c4-bc0c-c851859ad01b"/>
 

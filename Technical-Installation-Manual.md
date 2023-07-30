@@ -14,7 +14,7 @@
 
 1. Open your web browser
 
-2. Go to the Node.js website
+2. Go to the Node.js website: [Node.js/website](https://nodejs.org/en)
 
 3. Choose the LTS version
 
@@ -27,7 +27,7 @@
 
 1. Open the terminal
 
-2. Run the following command: sudo apt install nodejs 
+2. Run the following command: <b>sudo apt install nodejs </b>
 
 
 
@@ -35,7 +35,7 @@
 
 1. Open your web browser
 
-2. Go to the Node.js website
+2. Go to the Node.js website: [Node.js/website](https://nodejs.org/en)
 
 3. Choose the LTS version
 
@@ -45,7 +45,7 @@
 
 ### Verification
 
-Verify the installation by executing node -v
+Verify the installation by executing <b>node -v</b>
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
@@ -55,25 +55,25 @@ Verify the installation by executing node -v
 
 1. Open terminal
 
-2. Run the command: npm install --global yarn
+2. Run the command: <b>npm install --global yarn</b>
 
 
 ### Installation Steps For Linux
 
 1. Open the terminal
 
-2. Run the command: sudo apt install --no-install-recommends yarn
+2. Run the command: <b>sudo apt install --no-install-recommends yarn</b>
 
 
 ### Installation Steps For Mac
 
 1. Open terminal
 
-2. brew install yarn
+2. <b>brew install yarn</b>
 
 ### Verification
 
-Verify the installation by executing yarn --version
+Verify the installation by executing <b>yarn --version</b>
 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/e02c511a-a3f4-4a47-ba3d-5b8561fa883c"/>
@@ -88,11 +88,11 @@ Verify the installation by executing yarn --version
 
 1. Open the terminal
 
-2. Run the following command: npm install -g @angular/cli
+2. Run the following command: <b>npm install -g @angular/cli</b>
 
 ### Verification
 
-Verify the installation by executing ng version
+Verify the installation by executing <b>ng version</b>
 
 
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
@@ -103,11 +103,11 @@ Verify the installation by executing ng version
 
 1. Open the terminal
 
-2. Run the following command: npm install -g @ionic/cli
+2. Run the following command: <b>npm install -g @ionic/cli</b>
 
 ### Verification
 
-Verify the installation by executing ionic -v
+Verify the installation by executing <b>ionic -v</b>
 
 
 
@@ -132,7 +132,7 @@ Verify the installation by executing ionic -v
 
 ## Install Dependencies
 
-1. Run the following command: yarn install
+1. Run the following command: <b>yarn install</b>
 
 
 

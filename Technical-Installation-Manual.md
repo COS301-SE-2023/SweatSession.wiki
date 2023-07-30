@@ -6,6 +6,13 @@
 
 # Configuration Prerequisites
 
+## Recommended Hardware
+<table> 
+<tr>
+<td>Specific Computer Hardeware</td>
+<td>Minimum Requirements</td>
+</tr>
+
 ##  Backend
 
 ### Node.js :version 16+

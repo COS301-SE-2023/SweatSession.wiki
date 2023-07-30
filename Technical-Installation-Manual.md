@@ -29,9 +29,9 @@
 </tr>
 </table>
 
-##  Backend
+# Backend
 
-### Node.js :version 16+
+## Node.js :version 16+
 
 ### Installation Steps For Windows
 
@@ -72,7 +72,9 @@ Verify the installation by executing <b>node -v</b>
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/09ad7eb2-f757-4285-9e1a-e1722c69783a"/>
 
-### Yarn Installation
+
+## Yarn Installation
+
 
 ### Installation Steps For Windows
 
@@ -103,9 +105,9 @@ Verify the installation by executing <b>yarn --version</b>
 
 
 
-## Frontend
+# Frontend
 
-### Angular :version 16
+## Angular :version 16
 
 ### Installation Steps For All Operating Systems
 
@@ -120,7 +122,8 @@ Verify the installation by executing <b>ng version</b>
 
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
 
-### Ionic :version 7.1+
+
+## Ionic :version 7.1+
 
 ### Installation Steps For All Operating Systems
 
@@ -137,7 +140,8 @@ Verify the installation by executing <b>ionic -v</b>
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/68956d2e-18a6-4ccd-8904-2444de438bf5"/>
 
 
-## Firestore Database
+# Firestore Database
+
 
 1. Add Firebase Project
 
@@ -174,7 +178,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 6. Open the terminal and run the following command to install firebase cli: <b>npm install -g firebase-tools</b>
 
-7. Create a <b>.env</b> file and add the details from the firebase config in step 5. It should look like the picture below: 
+7. Create a <b>.env</b> file and add the details from the firebase config in step 5. It should look like the picture below with the details filled completely: 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/def493d9-2c68-46fd-af5c-d46c7b60bf6e"/>
 

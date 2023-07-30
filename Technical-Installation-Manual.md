@@ -126,7 +126,7 @@ Verify the installation by executing ionic -v
    * Link :[CreateGithubAccount](https://github.com/)
 
 2. To install our app you will have to clone the SweatSession repository
-   * You can use your terminal or git bash using the git clone command: 
+   * You can use your terminal or git bash using the git clone command: <b>gh repo clone COS301-SE-2023/SweatSession</b>
    * First go to our repository on Github and copy our repository url: [Github/SweatSession](https://github.com/COS301-SE-2023/SweatSession)
    * Then open the terminal or git bash on the folder you want to save the project and run the git command.
 

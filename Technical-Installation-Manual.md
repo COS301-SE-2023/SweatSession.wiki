@@ -12,6 +12,16 @@
 <td>Specific Computer Hardeware</td>
 <td>Minimum Requirements</td>
 </tr>
+
+<tr>
+<td>Specific Computer Hardeware</td>
+<td>Minimum Requirements</td>
+</tr>
+
+<tr>
+<td>Specific Computer Hardeware</td>
+<td>Minimum Requirements</td>
+</tr>
 </table>
 
 ##  Backend

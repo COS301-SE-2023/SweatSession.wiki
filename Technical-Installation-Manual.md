@@ -1,46 +1,47 @@
 # Introduction
 
-This document serves as a technical installation manual describing all the installation guidelines, prerequisites and deployment of the SweatSession application, in order for the user to be able to run the application locally. The SweatSession app was developed as a social, location-based mobile app that will enable users to schedule workout sessions with their friends, track their progress, view their friends' personal bests, and earn
-rewards for achieving their fitness goals. In order for the user to run the SweatSession application, software such as Ionic , Angular and Nodejs would have to be installed and configured.
+* This document serves as a technical installation manual describing all the installation guidelines, prerequisites and deployment of the SweatSession application, in order for the user to be able to run the application locally.
+* The SweatSession app was developed as a social, location-based mobile app that will enable users to schedule workout sessions with their friends, track their progress, view their friends' personal bests, and earn rewards for achieving their fitness goals.
+* In order for the user to run the SweatSession application, software such as Ionic , Angular and Node.js would have to be installed and configured.
 
 # Configuration Prerequisites
 
 ##  Backend
 
-### Nodejs :version 16+
+### Node.js :version 16+
 
 ### Installation Steps For Windows
 
 1. Open your web browser
 
-2.Go to the Node.js website
+2. Go to the Node.js website
 
-3.Choose the LTS version
+3. Choose the LTS version
 
-4.Download the Windows installer for the 64bit version
+4. Download the Windows installer for the 64bit version
 
-5.Run the installer 
+5. Run the installer 
 
 
 ### Installation Steps For Linux
 
-1.Open the terminal
+1. Open the terminal
 
-2.Run the following command: sudo apt install nodejs 
+2. Run the following command: sudo apt install nodejs 
 
 
 
 ### Installation Steps For Mac
 
-1.Open your web browser
+1. Open your web browser
 
-2.Go to the Node.js website
+2. Go to the Node.js website
 
-3.Choose the LTS version
+3. Choose the LTS version
 
-4.Download the macOS installer for the 64bit version
+4. Download the macOS installer for the 64bit version
 
-5.Run the installer 
+5. Run the installer 
 
 ### Verification
 
@@ -52,23 +53,23 @@ Verify the installation by executing node -v
 
 ### Installation Steps For Windows
 
-1.Open terminal
+1. Open terminal
 
-2.Run the command: npm install --global yarn
+2. Run the command: npm install --global yarn
 
 
 ### Installation Steps For Linux
 
-1.Open the terminal
+1. Open the terminal
 
-2.Run the command: sudo apt install --no-install-recommends yarn
+2. Run the command: sudo apt install --no-install-recommends yarn
 
 
 ### Installation Steps For Mac
 
-1.Open terminal
+1. Open terminal
 
-2.brew install yarn
+2. brew install yarn
 
 ### Verification
 
@@ -85,9 +86,9 @@ Verify the installation by executing yarn --version
 
 ### Installation Steps For All Operating Systems
 
-1.Open the terminal
+1. Open the terminal
 
-2.Run the following command: npm install -g @angular/cli
+2. Run the following command: npm install -g @angular/cli
 
 ### Verification
 
@@ -101,9 +102,9 @@ Verify the installation by executing ng version
 
 ### Installation Steps For All Operating Systems
 
-1.Open the terminal
+1. Open the terminal
 
-2.Run the following command: npm install -g @ionic/cli
+2. Run the following command: npm install -g @ionic/cli
 
 ### Verification
 
@@ -116,23 +117,23 @@ Verify the installation by executing ionic -v
 
 ## Firestore Database
 
-1.Add Firebase Project
+1. Add Firebase Project
   *Go to [Firebase Console](https://console.firebase.google.com/), login with your Google Account, then click on Add Project.  
 
 
 # Installation
 
-1.A Github account is required as well as the latest version of Git
+1. A Github account is required as well as the latest version of Git
    * Link :[CreateGithubAccount](https://github.com/)
 
-2.To install our app you will have to clone the SweatSession repository
-  * You can use your terminal or git bash using the git clone command
-  * First go to our repository on Github and copy our repository url : [Github/SweatSession](https://github.com/COS301-SE-2023/SweatSession)
-  * Then open the terminal or git bash on the folder you want to save the project and run the git command.
+2. To install our app you will have to clone the SweatSession repository
+   * You can use your terminal or git bash using the git clone command
+   * First go to our repository on Github and copy our repository url : [Github/SweatSession](https://github.com/COS301-SE-2023/SweatSession)
+   * Then open the terminal or git bash on the folder you want to save the project and run the git command.
 
 ## Install Dependencies
 
-1.Run the following command: yarn install
+1. Run the following command: yarn install
 
 
 

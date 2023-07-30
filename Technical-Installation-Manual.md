@@ -14,12 +14,17 @@
 </tr>
 
 <tr>
-<td>Specific Computer Hardeware</td>
+<td>CPU</td>
 <td>Minimum Requirements</td>
 </tr>
 
 <tr>
-<td>Specific Computer Hardeware</td>
+<td>Memory</td>
+<td>Minimum Requirements</td>
+</tr>
+
+<tr>
+<td>Storage</td>
 <td>Minimum Requirements</td>
 </tr>
 </table>

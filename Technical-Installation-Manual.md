@@ -163,13 +163,13 @@ Verify the installation by executing <b>ionic -v</b>
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/13e589b4-12b6-4e04-adb3-60afba2d3b3e"/>
 
 
-4. Click on Web App, you will see:
+4. Click on Web App, screen will display:
 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/ef496e10-6962-4ba4-bcd8-272e10b1fb0b"/>
 
 
-5. Set the nickname and choose Register App for turning into next step.
+5. Set the nickname and choose Register App to proceed to the next step.
 
 
  <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/292f0fba-4d58-47c4-bc0c-c851859ad01b"/>
@@ -177,6 +177,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 
 6. Open the terminal and run the following command to install firebase cli: <b>npm install -g firebase-tools</b>
+<br><br>
 
 7. Create a <b>.env</b> file and add the details from the firebase config in step 5. It should look like the picture below with the details filled completely: 
 

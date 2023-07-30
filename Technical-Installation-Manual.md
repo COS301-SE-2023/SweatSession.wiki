@@ -69,7 +69,7 @@ Verify the installation by executing <b>node -v</b>
 
 1. Open terminal
 
-2. <b>brew install yarn</b>
+2. Run the command: <b>brew install yarn</b>
 
 ### Verification
 

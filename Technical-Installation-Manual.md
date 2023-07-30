@@ -95,7 +95,6 @@ Verify the installation by executing yarn --version
 Verify the installation by executing ng version
 
 
-
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/226f4975-8af8-4f6b-a301-01996e4bd030"/>
 
 ### Ionic :version 7.1+
@@ -127,8 +126,8 @@ Verify the installation by executing ionic -v
    * Link :[CreateGithubAccount](https://github.com/)
 
 2. To install our app you will have to clone the SweatSession repository
-   * You can use your terminal or git bash using the git clone command
-   * First go to our repository on Github and copy our repository url : [Github/SweatSession](https://github.com/COS301-SE-2023/SweatSession)
+   * You can use your terminal or git bash using the git clone command: 
+   * First go to our repository on Github and copy our repository url: [Github/SweatSession](https://github.com/COS301-SE-2023/SweatSession)
    * Then open the terminal or git bash on the folder you want to save the project and run the git command.
 
 ## Install Dependencies

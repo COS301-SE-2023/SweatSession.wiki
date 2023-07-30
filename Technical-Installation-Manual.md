@@ -11,7 +11,7 @@ rewards for achieving their fitness goals. In order for the user to run the Swea
 
 ### Installation Steps For Windows
 
-1.Open your web browser
+1. Open your web browser
 
 2.Go to the Node.js website
 

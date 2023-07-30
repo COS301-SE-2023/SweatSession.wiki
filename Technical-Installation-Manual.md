@@ -211,7 +211,7 @@ Verify the installation by executing <b>ionic -v</b>
 2. To run the project on Linux or Mac:
    * Run the following command: <b>yarn start</b>
 
-3. To access the app, open the browser of your choice to [localhost4200](localhost:4200)
+3. To access the app, open the browser of your choice to <b>[localhost:4200](localhost:4200)</b>
 
 * [SweatSession/UserManual](https://www.canva.com/design/DAFpohzPf0o/yworgL9dgz7yBvimlBK_4w/edit?utm_content=DAFpohzPf0o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 

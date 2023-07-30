@@ -15,17 +15,17 @@
 
 <tr>
 <td>CPU</td>
-<td>Minimum Requirements</td>
+<td>Intel i5 / AMD Ryzen5</td>
 </tr>
 
 <tr>
 <td>Memory</td>
-<td>Minimum Requirements</td>
+<td>8GB (or higher)</td>
 </tr>
 
 <tr>
 <td>Storage</td>
-<td>Minimum Requirements</td>
+<td>5GB Free Space</td>
 </tr>
 </table>
 

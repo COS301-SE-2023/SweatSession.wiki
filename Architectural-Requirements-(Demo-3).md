@@ -26,8 +26,8 @@ The Service-Oriented Architecture pattern was another approach we decided to int
 
 
 
-![architecturediagram](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/f8ce9515-adad-4819-b864-879d1f722710)
-![clientserver](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/6d9b2698-bc79-4ddc-8d10-b2bdebac97ea)
+![architecture (1)](https://github.com/COS301-SE-2023/SweatSession/assets/114673615/9d66a993-bf26-4249-a1e9-9f254e152183)
+
 
 
 # Quality Requirements
@@ -43,21 +43,21 @@ Our app follows a layered architecture which separates all the code into their r
 
 ###  Performance
 
-Our app makes use of many approaches to improve performance. Asynchronous functions are used to execute simultaneously to speed up the app, we use Firestore which allows for real time updates and more. We also make use of lazy loading in some aspects of our code.
+Our app makes use of many approaches to improve performance. Asynchronous functions are used to execute simultaneously to speed up the app, we use Firestore which allows for real time updates and more. We also make use of lazy loading in some aspects of our code. These performance aspects are necessary as to provide a smooth and enjoyable experience for the user, which will in turn increase our user base and put more stress on the system. Hence a good design is needed to keep up with multiple concurrent users.
 
 
 
 
 ### Scalability
 
-Our app is accustomed to be scalable. Firestore uses a NO-SQL database which is accustomed for large volumes of data. This allows for significant growth in users without a bad hit to performance .	
+Our app is accustomed to be scalable. Firestore uses a NO-SQL database which is accustomed for large volumes of data. This allows for significant growth in users without a bad hit to performance. Since this is going to be an app in which the social factor is a big aspect, as well as us expecting many users, we need to ensure our design is scalable to handle large volumes of data.	
 
 
 
 
 ### Security
 
-We use Firestore for our backend which has in-built security features and encryption to protect users' data. We also do checks in Ionic when creating an account that passwords are suitable enough to be protected against brute force attacks.
+We use Firestore for our backend which has in-built security features and encryption to protect users' data. We also do checks in Ionic when creating an account that passwords are suitable enough to be protected against brute force attacks. This security is necessary to protect user credentials, which could become even more sensitive if in the production world, billing details could be used for certain features.
 
 
 

@@ -206,6 +206,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 
 # Deployment/Running
+
 1. To run the project on Windows:
    * Run the following command: <b>ng serve</b>
 
@@ -215,8 +216,17 @@ Verify the installation by executing <b>ionic -v</b>
 3. To access the app, open the browser of your choice to <b>[localhost:4200](localhost:4200)</b>
 
 <img src="https://github.com/COS301-SE-2023/SweatSession/assets/104630753/52aca997-847f-4470-b5cf-171bd9c34783"/>
+<br><br>
 
+# Hosting
 
+1. The SweatSession app has been deployed using Firebase hosting.
+
+2. Link to deployed app: [SweatSession/App](https://sweatsession.firebaseapp.com/SweatSession/login)
+
+<br><br>
+
+# User Manual
 
 * [SweatSession/UserManual](https://www.canva.com/design/DAFpohzPf0o/yworgL9dgz7yBvimlBK_4w/edit?utm_content=DAFpohzPf0o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 

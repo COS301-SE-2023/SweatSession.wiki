@@ -224,7 +224,7 @@ Verify the installation by executing <b>ionic -v</b>
 
 2. Link to deployed app: [SweatSession/App](https://sweatsession.firebaseapp.com/SweatSession/login)
 
-<br><br>
+<br>
 
 # User Manual
 

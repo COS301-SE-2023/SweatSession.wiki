@@ -43,14 +43,14 @@ Our app follows a layered architecture which separates all the code into their r
 
 ###  Performance
 
-Our app makes use of many approaches to improve performance. Asynchronous functions are used to execute simultaneously to speed up the app, we use Firestore which allows for real time updates and more. We also make use of lazy loading in some aspects of our code. These performance aspects are necessary as to provide a smooth and enjoyable experience for the user, which will in turn increase our user base and put more stress on the system. Hence a good design is needed to keep up with multiple concurrent users.
+Our app makes use of many approaches to improve performance. Asynchronous functions are used to execute simultaneously to speed up the app, we use Firestore which allows for real time updates and more. We also make use of lazy loading in some aspects of our code. These performance aspects are necessary as to provide a smooth and enjoyable experience for the user, which will in turn increase our user base and put more stress on the system. Hence a good design is needed to keep up with multiple concurrent users. We aim to keep any in app loading under 5 seconds and any external services under 10 seconds.
 
 
 
 
 ### Scalability
 
-Our app is accustomed to be scalable. Firestore uses a NO-SQL database which is accustomed for large volumes of data. This allows for significant growth in users without a bad hit to performance. Since this is going to be an app in which the social factor is a big aspect, as well as us expecting many users, we need to ensure our design is scalable to handle large volumes of data.	
+Our app is accustomed to be scalable. Firestore uses a NO-SQL database which is accustomed for large volumes of data. This allows for significant growth in users without a bad hit to performance. Since this is going to be an app in which the social factor is a big aspect, as well as us expecting many users, we need to ensure our design is scalable to handle large volumes of data. The Firebase plan we are using currently allows 100 concurrent users, but it can be upgraded on a paid for plan for up to 200000 concurrent users	
 
 
 

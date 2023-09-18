@@ -8,4 +8,3 @@ Remember, this guide is here to facilitate a smooth and enjoyable user experienc
 
 
 [Link To the User Manual PDF](https://github.com/COS301-SE-2023/SweatSession/files/12226132/Sweat.Session.FitnessApp.User.Manual.pdf)
-[Sweat.Session.FitnessApp.User.Manual.pdf](https://github.com/COS301-SE-2023/SweatSession/files/12652301/Sweat.Session.FitnessApp.User.Manual.pdf)

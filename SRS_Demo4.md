@@ -182,6 +182,5 @@ Below are some use case diagrams of the features we have implemented.
 
 > ### Deployment Diagram
 
-![image](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/b0511e4a-38f0-490c-b7bb-fe1db8f90915)
-
+![image](https://github.com/COS301-SE-2023/SweatSession/assets/95973048/79d0e94c-d80a-4e18-bfa2-5338119e6098)
 

@@ -110,7 +110,38 @@ The functional requirements of SweatSession are listed as follows:
    So that I can improve my fitness and overall wellbeing.
 
 ***
+## Wow Factors
 
+To increase the user experience and impress users, we developed 2 wow factors related to our app to elevate the experience.
+
+> ### Exercise explorer:
+The exercise explorer is a system that has a 3D Model that the user can interact with. This model is is segmented into different muscle groups, and the user can click on the muscle groups. Depending on which muscle the user clicks, the app will navigate to a page with exercises and instructional information to perform these exercises for the respective muscle groups.
+
+* Model
+
+<img width="157" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/be7a1e2c-a9af-405a-b9da-429c1ad5314d">
+
+* Exercises
+
+<img width="155" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/f4a76d00-9d33-449d-bb30-36086ee68646">
+
+
+> ### Diet Calculator:
+The diet calculator is our second wow factor that has three modes. The first mode, target, makes use of equations to calculate the users target calories per day based on their health information stored in the health data. The second mode, intake, makes use of an API. It uses an NLP to digest a user's prompt of what they ate into its individual parts, and compare these parts to the database and give the total caloric and macronutrient information. The final mode is called workout and it calculates how many calories a user burns based on the exercises they do using MET equations. These exercises can either be manually added, or imported from a pre-existing schedule for quality of life purposes.
+
+* Target
+
+<img width="157" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/d593e417-0c53-4b0d-81bc-65e7374b3b6d">
+
+* Diet
+
+<img width="156" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/31fc85db-e13c-453e-ad5d-e50a3307fa90">
+
+* Workout
+
+<img width="156" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/3ca5cd56-49cc-4dba-929a-6ef42c0d3a34">
+
+***
 
 > ### Use Case Diagrams
 Below are some use case diagrams of the features we have implemented.

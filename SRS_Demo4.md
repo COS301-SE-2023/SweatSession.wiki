@@ -97,6 +97,18 @@ The functional requirements of SweatSession are listed as follows:
    I want to set fitness goals for myself,
    So that I can have a clear target to work towards.
 
+### Calorie Calculator
+  
+   As a user,
+   I want to calculate the calories and nutritional values of the food I consume,
+   So that I can control my food intake and achieve my fitness goals.
+
+### Exercise Explorer
+
+   As a user,
+   I want to discover new stretching techniques and exercises,
+   So that I can improve my fitness and overall wellbeing.
+
 ***
 
 

@@ -33,7 +33,7 @@ The Model View Controller (MVC) pattern was yet another approach we employed to 
 
 
 
-![updatedarchitecture drawio (1)](https://github.com/COS301-SE-2023/SweatSession/assets/114673615/c26742ff-5546-4cf6-b1ce-4c3327da8801)
+![final drawio](https://github.com/COS301-SE-2023/SweatSession/assets/114673615/d2ebfa23-b7e6-4539-9590-26b092b67303)
 
 
 

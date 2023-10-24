@@ -3,7 +3,7 @@
 <table style="border: none;">
  <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://user-images.githubusercontent.com/105363824/235460447-04444139-b144-405c-9872-10660aaed8c9.png" width="300" height="auto">
+      <img src="https://user-images.githubusercontent.com/105363824/235460447-04444139-b144-405c-9872-10660aaed8c9.png" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Triumph Ndlovu</b><br>
@@ -19,7 +19,7 @@
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://user-images.githubusercontent.com/105363824/235459776-1a225bed-b674-4666-86cb-dce066c43f63.png" width="150" height="auto">
+      <img src="https://user-images.githubusercontent.com/105363824/235459776-1a225bed-b674-4666-86cb-dce066c43f63.png" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Daniel Bezuidenhout</b><br>
@@ -32,7 +32,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="150" height="auto">
+      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Shuaib Nuruddin</b><br>
@@ -72,7 +72,7 @@ I have also worked on DevOps:
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="150" height="auto">
+      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Luqmaan Abram</b><br>
@@ -92,7 +92,7 @@ I am a passionate 3rd year Computer Science student studying at the University o
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="150" height="auto">
+      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Thabo Letsoalo</b><br>

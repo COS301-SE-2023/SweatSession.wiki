@@ -38,7 +38,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
             <b>Shuaib Nuruddin</b><br>
 I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.
       <br>
-### I have worked on the following features:
+I have worked on the following features:
 <ul>
   <li>Login</li>
   <li>Registration</li>
@@ -47,12 +47,12 @@ I'm a 3rd year Computer Science student at the University of Pretoria. I'm passi
   <li>Join a Workout with a Friend</li>
   <li>Workout Calories Calculator</li>
 </ul>
-### I have worked on the following documents:
+I have worked on the following documents:
 <ul>
   <li>Class Diagram</li>
   <li>Deployment Diagram</li>
 </ul>
-### I have also worked on DevOps:
+I have also worked on DevOps:
 <ul>
   <li>Deployment</li>
   <li>Automated Integration and Automation Testing</li>

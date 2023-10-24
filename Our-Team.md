@@ -1,4 +1,4 @@
-### Members
+## Members
 
 <table style="border: none;">
  <tr>
@@ -38,20 +38,26 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
             <b>Shuaib Nuruddin</b><br>
 I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.
       <br>
-I have worked on the following features:
-- Login
-- Registration
-- Points
-- Location Based Services
-- Join a Workout with a Friend
-- Workout Calories Calculator
-I have worked on the following documents:
-- Class Diagram
-- Deployment Diagram
-I have also worked on DevOps:
-- Deployment
-- Automated Integration and Automation Testing
-- Automated SonarCloud Testing
+### I have worked on the following features:
+<ul>
+  <li>Login</li>
+  <li>Registration</li>
+  <li>Points</li>
+  <li>Location Based Services</li>
+  <li>Join a Workout with a Friend</li>
+  <li>Workout Calories Calculator</li>
+</ul>
+### I have worked on the following documents:
+<ul>
+  <li>Class Diagram</li>
+  <li>Deployment Diagram</li>
+</ul>
+### I have also worked on DevOps:
+<ul>
+  <li>Deployment</li>
+  <li>Automated Integration and Automation Testing</li>
+  <li>Automated SonarCloud Testing</li>
+</ul>
       <br>
       <a href="https://github.com/ShuaibNuruddin">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>

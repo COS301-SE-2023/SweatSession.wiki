@@ -52,7 +52,6 @@ I have also worked on DevOps:
 - Deployment
 - Automated Integration and Automation Testing
 - Automated SonarCloud Testing
-
       <br>
       <a href="https://github.com/ShuaibNuruddin">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>

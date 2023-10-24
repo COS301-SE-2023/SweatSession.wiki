@@ -36,8 +36,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Shuaib Nuruddin</b><br>
-I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.
-      <br>  
+I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.<br>
 I have worked on the following features:
 <ul>
   <li>Login</li>
@@ -58,7 +57,6 @@ I have also worked on DevOps:
   <li>Automated Integration and Automation Testing</li>
   <li>Automated SonarCloud Testing</li>
 </ul>
-      <br>
       <a href="https://github.com/ShuaibNuruddin">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
       </a>

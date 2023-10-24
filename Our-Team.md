@@ -109,6 +109,7 @@ I am a passionate 3rd year Computer Science student studying at the University o
   </a>
   </tr>
 </table>
-Conact Us:<br> <a href="the.synapse.solution@gmail.com">
+Contact Us:<br>
+<a href="the.synapse.solution@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
 </a>

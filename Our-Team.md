@@ -14,6 +14,25 @@
       </a>
       <a href="https://www.linkedin.com/in/triumph-ndlovu-425b73274/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:realtriumphndlovu@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
+</a>
+<details>
+<summary>Contributions</summary>
+My Contributions include:
+<ul>
+  <li>Fitness Goals feature</li>
+  <li>Personal Best feature</li>
+  <li>Profile feature</li>
+  <li>Target Calories Calculator feature</li>
+  <li>Dark Mode Ui-Base</li>
+  <li>Weight&Calories History Tracking feature</li>
+  <li>Exercise Explorer viewing</li>
+  <li>User Manual</li>
+</ul>
+
+</details>
 </table>
 
 <table style="border: none;">

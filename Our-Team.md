@@ -10,7 +10,7 @@
     I'm a computer science student with a passion for problem-solving through elegant and efficient code. I'm excited to be part of the next generation of programmers who are pushing the boundaries of what's possible.
       <br>
       <a href="https://github.com/TriumphNdlovu">
-        <img src="https://img.icons8.com/material-rounded/24/000000/github.png" width="30" height="30"/>
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" width="30" height="30"/>
       </a>
       <a href="https://www.linkedin.com/in/triumph-ndlovu-425b73274/">
   <img src="https://img.icons8.com/fluency/24/000000/linkedin.png"/>
@@ -26,7 +26,7 @@
 I'm currently in my 3rd year of undergraduate studies at the University of Pretoria, majoring in Computer Science. My main interests lie in Full Stack Development, Design and Databases. I love exploring the interplay between these fields and pushing the boundaries of what is possible.
       <br>
       <a href="https://github.com/Daniel-Bezuidenhout">
-        <img src="https://img.icons8.com/material-rounded/24/000000/github.png" width="30" height="30"/>
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" width="30" height="30"/>
       </a></tr></table>
 
 <table style="border: none;">
@@ -39,7 +39,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
 I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.
       <br>
       <a href="https://github.com/ShuaibNuruddin">
-        <img src="https://img.icons8.com/material-rounded/24/000000/github.png" width="30" height="30"/>
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" width="30" height="30"/>
       </a>
   <a href="https://za.linkedin.com/in/shuaib-nuruddin-2b4808267">
   <img src="https://img.icons8.com/fluency/24/000000/linkedin.png"/>
@@ -57,7 +57,7 @@ I'm a 3rd year Computer Science student at the University of Pretoria. I'm passi
 I am a passionate 3rd year Computer Science student studying at the University of Pretoria , as an aspiring Full Stack Developer I am familiar with multiple backend and frontend technologies. Other fields which I am interested in, include Cyber-security and Data-engineering.
       <br>
       <a href="https://github.com/LUQMAAN-ABRAM">
-        <img src="https://img.icons8.com/material-rounded/24/000000/github.png" width="30" height="30"/>
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" width="30" height="30"/>
       </a>
   <a href="https://www.linkedin.com/in/luqmaan-abram-0a0807251/?originalSubdomain=za">
   <img src="https://img.icons8.com/fluency/24/000000/linkedin.png"/>
@@ -80,7 +80,7 @@ I am a passionate 3rd year Computer Science student studying at the University o
         <img src="https://img.icons8.com/material-rounded/24/000000/github.png" width="30" height="30"/>
       </a>
   <a href="https://www.linkedin.com/in/t-joe-lets-992746270/">
-  <img src="https://img.icons8.com/fluency/24/000000/linkedin.png"/>
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   </tr>
 </table>

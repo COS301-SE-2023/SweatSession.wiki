@@ -7,4 +7,4 @@ Learn About Features: If you want to discover how to leverage specific features 
 Remember, this guide is here to facilitate a smooth and enjoyable user experience. We hope it proves to be a helpful companion as you explore all the opportunities our app has to offer.
 
 
-[Link To the User Manual PDF](https://github.com/COS301-SE-2023/SweatSession/files/12226132/Sweat.Session.FitnessApp.User.Manual.pdf)
+[Link To the User Manual PDF](https://drive.google.com/file/d/1FO49XGFE1FJEOyHoBlKEkKIhqO7e71mr/view?usp=sharing)

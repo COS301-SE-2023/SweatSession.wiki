@@ -3,7 +3,7 @@
 <table style="border: none;">
  <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://user-images.githubusercontent.com/105363824/235460447-04444139-b144-405c-9872-10660aaed8c9.png" width="150" height="auto">
+      <img src="https://user-images.githubusercontent.com/105363824/235460447-04444139-b144-405c-9872-10660aaed8c9.png" width="300" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Triumph Ndlovu</b><br>

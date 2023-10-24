@@ -15,9 +15,6 @@
       <a href="https://www.linkedin.com/in/triumph-ndlovu-425b73274/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:realtriumphndlovu@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
-</a>
 <details>
 <summary>Contributions</summary>
 My Contributions include:
@@ -33,6 +30,10 @@ My Contributions include:
 </ul>
 
 </details>
+<a href="mailto:realtriumphndlovu@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
+</a>
+
 </table>
 
 <table style="border: none;">

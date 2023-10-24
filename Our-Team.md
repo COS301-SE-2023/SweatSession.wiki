@@ -83,7 +83,21 @@ I have also worked on DevOps:
     <td style="vertical-align: top; width: 70%;">
             <b>Luqmaan Abram</b><br>
 I am a passionate 3rd year Computer Science student studying at the University of Pretoria , as an aspiring Full Stack Developer I am familiar with multiple backend and frontend technologies. Other fields which I am interested in, include Cyber-security and Data-engineering.
-      <br>
+      <br><br>
+<details>
+<summary>Contributions</summary>
+My Contributions include:
+<ul>
+  <li>UI/Design</li>
+  <li>Notifications System</li>
+  <li>Exercise Explorer</li>
+  <li>Chatbot</li>
+  <li>Unit Testing</li>
+  <li>Integration Testing</li>
+  <li>Technical Installation Manual</li>
+</ul>
+
+</details>
       <a href="https://github.com/LUQMAAN-ABRAM">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
       </a>

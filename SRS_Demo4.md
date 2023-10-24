@@ -119,11 +119,11 @@ The exercise explorer is a system that has a 3D Model that the user can interact
 
 * Model
 
-<img width="157" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/be7a1e2c-a9af-405a-b9da-429c1ad5314d">
+<img width="157" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/eb50e05e-f177-4b6e-8a5c-989620bf433e">
 
 * Exercises
 
-<img width="155" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/f4a76d00-9d33-449d-bb30-36086ee68646">
+<img width="155" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/675333e3-314c-4894-b176-bc57d2546ac5">
 
 
 > ### Diet Calculator:
@@ -131,15 +131,15 @@ The diet calculator is our second wow factor that has three modes. The first mod
 
 * Target
 
-<img width="157" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/d593e417-0c53-4b0d-81bc-65e7374b3b6d">
+<img width="155" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/6dad5243-3af5-4019-8281-36632f721f59">
 
 * Diet
 
-<img width="156" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/31fc85db-e13c-453e-ad5d-e50a3307fa90">
+<img width="156" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/53b86639-fb9c-44b6-a104-388d60bdba6b">
 
 * Workout
 
-<img width="156" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/3ca5cd56-49cc-4dba-929a-6ef42c0d3a34">
+<img width="151" alt="image" src="https://github.com/COS301-SE-2023/SweatSession/assets/114673615/d18e8693-66ac-4071-ac11-ebed93369fb8">
 
 ***
 

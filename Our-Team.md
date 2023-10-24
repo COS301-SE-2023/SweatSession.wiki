@@ -105,6 +105,9 @@ My Contributions include:
   <a href="https://www.linkedin.com/in/luqmaan-abram-0a0807251/?originalSubdomain=za">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+<a href="mailto:luqmaanabram01@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
+</a>
   </tr>
 </table>
 

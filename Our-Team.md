@@ -19,7 +19,7 @@
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://user-images.githubusercontent.com/105363824/235459776-1a225bed-b674-4666-86cb-dce066c43f63.png" width="400" height="auto">
+      <img src="https://user-images.githubusercontent.com/105363824/235459776-1a225bed-b674-4666-86cb-dce066c43f63.png" width="500" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Daniel Bezuidenhout</b><br>

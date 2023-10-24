@@ -145,12 +145,31 @@ My Contributions include:
     <td style="vertical-align: top; width: 70%;">
             <b>Thabo Letsoalo</b><br>
  Hi, I am a Computer Science student at the University of Pretoria. I am a task oriented and dedicated individual who puts his all into bringing tasks into fruition. I am Passionate about coding and learning new technologies.
-      <br>
+      <br><br>
+<details>
+<summary>Contributions</summary>
+My Contributions include:
+<ul>
+  <li>User Interface and Design</li>
+  <li>Friendship features</li>
+  <li>Workout scheduling functionality</li>
+  <li>Messaging capabilities</li>
+  <li>Chat group functionalities</li>
+  <li>Leaderboard implementation</li>
+  <li>Dashboard development</li>
+  <li>Profile enhancements</li>
+  <li>App theme design</li>
+  <li>Overall app optimization and bug fixing</li>
+</ul>
+</details>
       <a href="https://github.com/ThaboLetsoalo">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
       </a>
   <a href="https://www.linkedin.com/in/t-joe-lets-992746270/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:letstjoe@gmail.com">
+   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
   </a>
   </tr>
 </table>

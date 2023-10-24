@@ -94,6 +94,7 @@ My Contributions include:
   <li>Chatbot</li>
   <li>Unit Testing</li>
   <li>Integration Testing</li>
+  <li>CI/CD Actions</li>
   <li>Technical Installation Manual</li>
 </ul>
 

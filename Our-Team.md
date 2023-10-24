@@ -37,7 +37,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
     <td style="vertical-align: top; width: 70%;">
             <b>Shuaib Nuruddin</b><br>
 I'm a 3rd year Computer Science student at the University of Pretoria. I'm passionate about software engineering and enjoy learning about new technologies. I am also interested in AI, data science and cyber security.
-      <br>
+      <br>  
 I have worked on the following features:
 <ul>
   <li>Login</li>
@@ -65,6 +65,9 @@ I have also worked on DevOps:
   <a href="https://za.linkedin.com/in/shuaib-nuruddin-2b4808267">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+<a href="mailto:shuaibnuruddin555@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=email&logoColor=white" alt="Email" />
+</a>
   </tr>
 </table>
 

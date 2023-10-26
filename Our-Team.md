@@ -165,7 +165,7 @@ My Contributions include:
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="400" height="auto">
+      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/abfb8acf-9ce9-4692-bfe9-6450a081f55f" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Thabo Letsoalo</b><br>

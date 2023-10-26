@@ -84,7 +84,7 @@ I'm currently in my 3rd year of undergraduate studies at the University of Preto
 <table style="border: none;">
   <tr>
     <td style="vertical-align: top; width: 30%;">
-      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/113734523/d6250027-b625-45d5-add2-22faa2f22529" width="400" height="auto">
+      <img src="https://github.com/COS301-SE-2023/SweatSession/assets/95973048/17c9f657-6554-4e78-83c4-874264ca4c37" width="400" height="auto">
     </td>
     <td style="vertical-align: top; width: 70%;">
             <b>Shuaib Nuruddin</b><br>

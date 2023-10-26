@@ -48,6 +48,27 @@ My Contributions include:
     <td style="vertical-align: top; width: 70%;">
             <b>Daniel Bezuidenhout</b><br>
 I'm currently in my 3rd year of undergraduate studies at the University of Pretoria, majoring in Computer Science. My main interests lie in Full Stack Development, Design and Databases. I love exploring the interplay between these fields and pushing the boundaries of what is possible.
+      <details>
+      <summary>Contributions</summary>
+      I have worked on the following features:
+      <ul>
+        <li>Health Data Form</li>
+        <li>Health Data Service</li>
+        <li>Chatbot</li>
+        <li>Workout planning</li>
+        <li>Exercise Explorer Object and Service</li>
+        <li>Intake Calories Calculator</li>
+      </ul>
+      I have worked on the following documents:
+      <ul>
+        <li>Architectural Diagram</li>
+        <li>Architectural Requirements</li>
+        <li>SRS Documents</li>
+        <li>Use Case Diagrams</li>
+        <li>Coding Standards</li>
+        <li>Logo Design</li>
+      </ul>
+</details>
       <br>
       <a href="https://github.com/Daniel-Bezuidenhout">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
